@@ -8,9 +8,6 @@
 <img src="https://img.shields.io/github/followers/vedantvedpathak007-ai?label=Followers&style=flat&color=7c3aed&labelColor=1e1b4b&logo=github" alt="GitHub followers" />
 <img src="https://img.shields.io/github/stars/vedantvedpathak007-ai?affiliations=OWNER&label=Stars&style=flat&color=7c3aed&labelColor=1e1b4b&logo=github" alt="GitHub stars" /></p>
 <br>
-## Quick Links<br>
-- 🌐 **Portfolio:** [vedant-portfolio2006.vercel.app](https://vedant-portfolio2006.vercel.app)<br>
-- 📄 **Resume:** [View / Download Resume (PDF)](https://github.com/vedantvedpathak007-ai/vedantvedpathak007-ai/blob/main/Resume.pdf)<br>
 ## About
 
 <table>
