@@ -3,12 +3,14 @@
 <h1>vedantvedpathak007-ai</h1>
 <p><b>Backend or systems engineer</b></p>
 <p><a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=720&lines=Jupyter%20Notebook%20%C2%B7%20Python%20%C2%B7%20C%2B%2B%20%C2%B7%20HTML" alt="" /></a></p>
-<p><a href="https://github.com/vedantvedpathak007-ai"><img src="https://img.shields.io/badge/GitHub-Follow-24292f?style=for-the-badge&amp;labelColor=1e1b4b&amp;logo=github&amp;logoColor=white" alt="GitHub: Follow" /></a></p>
+<p><a href="https://github.com/vedantvedpathak007-ai"><img src="https://img.shields.io/badge/GitHub-Follow-24292f?style=for-the-badge&labelColor=1e1b4b&logo=github&logoColor=white" alt="GitHub: Follow" /></a></p>
 <p><img src="https://komarev.com/ghpvc/?username=vedantvedpathak007-ai&label=Profile%20views&color=7c3aed&style=flat" alt="Profile views" />
 <img src="https://img.shields.io/github/followers/vedantvedpathak007-ai?label=Followers&style=flat&color=7c3aed&labelColor=1e1b4b&logo=github" alt="GitHub followers" />
 <img src="https://img.shields.io/github/stars/vedantvedpathak007-ai?affiliations=OWNER&label=Stars&style=flat&color=7c3aed&labelColor=1e1b4b&logo=github" alt="GitHub stars" /></p>
-</div>
-
+<br>
+## Quick Links<br>
+- 🌐 **Portfolio:** [vedant-portfolio2006.vercel.app](https://vedant-portfolio2006.vercel.app)<br>
+- 📄 **Resume:** [View / Download Resume (PDF)](https://github.com/vedantvedpathak007-ai/vedantvedpathak007-ai/blob/main/Resume.pdf)<br>
 ## About
 
 <table>
@@ -18,7 +20,7 @@
 </tbody>
 </table>
 
-## Featured projects
+<br>
 
 ### <a href="https://github.com/vedantvedpathak007-ai/cep-group-project">cep-group-project</a>
 
@@ -32,6 +34,8 @@
 
 ## Skills
 
+<br>
+
 ### Languages
 
 <p><img src="https://skillicons.dev/icons?i=python,cpp,javascript&theme=dark&perline=12" alt="Python, C++, JavaScript" /></p>
@@ -40,7 +44,7 @@
 
 <p><img src="https://skillicons.dev/icons?i=html,css&theme=dark&perline=12" alt="HTML, CSS" /></p>
 
-### AI &amp; ML
+### AI & ML
 
 <p><img src="https://skillicons.dev/icons?i=jupyter&theme=dark&perline=12" alt="Jupyter Notebook" /></p>
 
@@ -50,6 +54,8 @@
 
 ## GitHub activity
 
+<br>
+
 <table>
 <thead><tr><th align="right">Contributions (last year)</th><th align="right">Current streak</th><th align="right">Longest streak</th><th align="right">Stars</th><th align="right">Repositories</th></tr></thead>
 <tbody>
@@ -57,13 +63,15 @@
 </tbody>
 </table>
 
-<sub>Top languages</sub><br />
-<b>Jupyter Notebook</b> 99% &nbsp;·&nbsp; <b>Python</b> 1%
-
 ## Contact
 
+<br>
+
 <a href="https://github.com/vedantvedpathak007-ai">GitHub</a>
+
+<br>
 
 <img src="https://www.gitskins.com/readme-assets/resume-wave-footer.svg" width="100%" alt="" />
 
 <sub>Résumé README · made with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
+</div>
